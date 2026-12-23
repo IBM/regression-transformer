@@ -1,4 +1,4 @@
-transformers==v5.10.1
+transformers==v5.25.0
 torch==2.13.0
 tqdm
 numpy
